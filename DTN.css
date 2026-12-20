@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+/* Container */
+   .parant{  
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Toast Box */
+.toast{
+    width: 250px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    color: black;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    animation: slideDown 0.5s ease;
+}
+
+/* Types of Toast */
+.success{
+    background-color: #28a745;
+}
+
+.error{
+    background-color: #dc3545;
+}
+
+.warning{
+    background-color: #ffc107;
+    color: black;
+}
+
+/* Animation */
+@keyframes slideDown{
+    from{
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
